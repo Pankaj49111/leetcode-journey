@@ -1,24 +1,21 @@
 class Solution {
     public int nthUglyNumber(int n) {
-        if(n<=6) return n;
+        int[] dp = new int[n];
+        dp[0] = 1;
+        int i2 = 0, i3 = 0, i5 = 0;
 
-        Queue<Long> pq = new PriorityQueue<>();
-        Set<Long> seen = new HashSet<>();
+        for (int k = 1; k < n; k++) {
+            int next2 = dp[i2] * 2;
+            int next3 = dp[i3] * 3;
+            int next5 = dp[i5] * 5;
 
-        pq.offer(1L); seen.add(1L);
+            int nextUgly = Math.min(next2, Math.min(next3, next5));
+            dp[k] = nextUgly;
 
-        long ugly = 1;
-        for(int i=0; i<n; i++){
-            ugly = pq.poll();
-
-            long a = ugly*2;
-            long b = ugly*3;
-            long c = ugly*5;
-
-            if(seen.add(a)) pq.offer(a);
-            if(seen.add(b)) pq.offer(b);
-            if(seen.add(c)) pq.offer(c);
+            if (nextUgly == next2) i2++;
+            if (nextUgly == next3) i3++;
+            if (nextUgly == next5) i5++;
         }
-        return (int)ugly;
+        return dp[n - 1];
     }
 }

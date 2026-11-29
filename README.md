@@ -12,6 +12,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0067-add-binary](https://github.com/Pankaj49111/leetcode-journey/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Pankaj49111/leetcode-journey/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Pankaj49111/leetcode-journey/tree/master/0168-excel-sheet-column-title) |
+| [0264-ugly-number-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0264-ugly-number-ii) |
 | [0342-power-of-four](https://github.com/Pankaj49111/leetcode-journey/tree/master/0342-power-of-four) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Pankaj49111/leetcode-journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0679-24-game](https://github.com/Pankaj49111/leetcode-journey/tree/master/0679-24-game) |
@@ -393,6 +394,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0128-longest-consecutive-sequence](https://github.com/Pankaj49111/leetcode-journey/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/Pankaj49111/leetcode-journey/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/Pankaj49111/leetcode-journey/tree/master/0205-isomorphic-strings) |
+| [0264-ugly-number-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pankaj49111/leetcode-journey/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Pankaj49111/leetcode-journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Pankaj49111/leetcode-journey/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -549,6 +551,7 @@ This repository contains my accepted LeetCode Java submissions.
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pankaj49111/leetcode-journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Pankaj49111/leetcode-journey/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pankaj49111/leetcode-journey/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Pankaj49111/leetcode-journey/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pankaj49111/leetcode-journey/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -826,6 +829,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0152-maximum-product-subarray](https://github.com/Pankaj49111/leetcode-journey/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Pankaj49111/leetcode-journey/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Pankaj49111/leetcode-journey/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Pankaj49111/leetcode-journey/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/Pankaj49111/leetcode-journey/tree/master/0354-russian-doll-envelopes) |

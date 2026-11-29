@@ -90,6 +90,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0756-pyramid-transition-matrix](https://github.com/Pankaj49111/leetcode-journey/tree/master/0756-pyramid-transition-matrix) |
 | [0763-partition-labels](https://github.com/Pankaj49111/leetcode-journey/tree/master/0763-partition-labels) |
 | [0782-jewels-and-stones](https://github.com/Pankaj49111/leetcode-journey/tree/master/0782-jewels-and-stones) |
+| [0792-number-of-matching-subsequences](https://github.com/Pankaj49111/leetcode-journey/tree/master/0792-number-of-matching-subsequences) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Pankaj49111/leetcode-journey/tree/master/0944-delete-columns-to-make-sorted) |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0955-delete-columns-to-make-sorted-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0960-delete-columns-to-make-sorted-iii) |
@@ -207,6 +208,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Pankaj49111/leetcode-journey/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0713-subarray-product-less-than-k](https://github.com/Pankaj49111/leetcode-journey/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Pankaj49111/leetcode-journey/tree/master/0739-daily-temperatures) |
+| [0792-number-of-matching-subsequences](https://github.com/Pankaj49111/leetcode-journey/tree/master/0792-number-of-matching-subsequences) |
 | [0840-magic-squares-in-grid](https://github.com/Pankaj49111/leetcode-journey/tree/master/0840-magic-squares-in-grid) |
 | [0875-koko-eating-bananas](https://github.com/Pankaj49111/leetcode-journey/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Pankaj49111/leetcode-journey/tree/master/0877-stone-game) |
@@ -412,6 +414,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0756-pyramid-transition-matrix](https://github.com/Pankaj49111/leetcode-journey/tree/master/0756-pyramid-transition-matrix) |
 | [0763-partition-labels](https://github.com/Pankaj49111/leetcode-journey/tree/master/0763-partition-labels) |
 | [0782-jewels-and-stones](https://github.com/Pankaj49111/leetcode-journey/tree/master/0782-jewels-and-stones) |
+| [0792-number-of-matching-subsequences](https://github.com/Pankaj49111/leetcode-journey/tree/master/0792-number-of-matching-subsequences) |
 | [0840-magic-squares-in-grid](https://github.com/Pankaj49111/leetcode-journey/tree/master/0840-magic-squares-in-grid) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Pankaj49111/leetcode-journey/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0940-fruit-into-baskets](https://github.com/Pankaj49111/leetcode-journey/tree/master/0940-fruit-into-baskets) |
@@ -621,6 +624,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0211-design-add-and-search-words-data-structure](https://github.com/Pankaj49111/leetcode-journey/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0386-lexicographical-numbers](https://github.com/Pankaj49111/leetcode-journey/tree/master/0386-lexicographical-numbers) |
 | [0692-top-k-frequent-words](https://github.com/Pankaj49111/leetcode-journey/tree/master/0692-top-k-frequent-words) |
+| [0792-number-of-matching-subsequences](https://github.com/Pankaj49111/leetcode-journey/tree/master/0792-number-of-matching-subsequences) |
 ## Linked List
 |  |
 | ------- |
@@ -684,6 +688,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0451-sort-characters-by-frequency](https://github.com/Pankaj49111/leetcode-journey/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/Pankaj49111/leetcode-journey/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Pankaj49111/leetcode-journey/tree/master/0692-top-k-frequent-words) |
+| [0792-number-of-matching-subsequences](https://github.com/Pankaj49111/leetcode-journey/tree/master/0792-number-of-matching-subsequences) |
 | [1014-k-closest-points-to-origin](https://github.com/Pankaj49111/leetcode-journey/tree/master/1014-k-closest-points-to-origin) |
 | [1202-smallest-string-with-swaps](https://github.com/Pankaj49111/leetcode-journey/tree/master/1202-smallest-string-with-swaps) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Pankaj49111/leetcode-journey/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -797,6 +802,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pankaj49111/leetcode-journey/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Pankaj49111/leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Pankaj49111/leetcode-journey/tree/master/0713-subarray-product-less-than-k) |
+| [0792-number-of-matching-subsequences](https://github.com/Pankaj49111/leetcode-journey/tree/master/0792-number-of-matching-subsequences) |
 | [0875-koko-eating-bananas](https://github.com/Pankaj49111/leetcode-journey/tree/master/0875-koko-eating-bananas) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/Pankaj49111/leetcode-journey/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [0947-online-election](https://github.com/Pankaj49111/leetcode-journey/tree/master/0947-online-election) |
@@ -841,6 +847,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0647-palindromic-substrings](https://github.com/Pankaj49111/leetcode-journey/tree/master/0647-palindromic-substrings) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Pankaj49111/leetcode-journey/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Pankaj49111/leetcode-journey/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+| [0792-number-of-matching-subsequences](https://github.com/Pankaj49111/leetcode-journey/tree/master/0792-number-of-matching-subsequences) |
 | [0799-champagne-tower](https://github.com/Pankaj49111/leetcode-journey/tree/master/0799-champagne-tower) |
 | [0867-new-21-game](https://github.com/Pankaj49111/leetcode-journey/tree/master/0867-new-21-game) |
 | [0877-stone-game](https://github.com/Pankaj49111/leetcode-journey/tree/master/0877-stone-game) |

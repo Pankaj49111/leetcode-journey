@@ -197,6 +197,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0410-split-array-largest-sum](https://github.com/Pankaj49111/leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0474-ones-and-zeroes](https://github.com/Pankaj49111/leetcode-journey/tree/master/0474-ones-and-zeroes) |
 | [0496-next-greater-element-i](https://github.com/Pankaj49111/leetcode-journey/tree/master/0496-next-greater-element-i) |
+| [0518-coin-change-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/Pankaj49111/leetcode-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Pankaj49111/leetcode-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/Pankaj49111/leetcode-journey/tree/master/0605-can-place-flowers) |
@@ -843,6 +844,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [0354-russian-doll-envelopes](https://github.com/Pankaj49111/leetcode-journey/tree/master/0354-russian-doll-envelopes) |
 | [0410-split-array-largest-sum](https://github.com/Pankaj49111/leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0474-ones-and-zeroes](https://github.com/Pankaj49111/leetcode-journey/tree/master/0474-ones-and-zeroes) |
+| [0518-coin-change-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Pankaj49111/leetcode-journey/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/Pankaj49111/leetcode-journey/tree/master/0647-palindromic-substrings) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Pankaj49111/leetcode-journey/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -1275,4 +1277,12 @@ This repository contains my accepted LeetCode Java submissions.
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Pankaj49111/leetcode-journey/tree/master/3934-smallest-unique-subarray) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->

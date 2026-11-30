@@ -1280,9 +1280,11 @@ This repository contains my accepted LeetCode Java submissions.
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Pankaj49111/leetcode-journey/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Pankaj49111/leetcode-journey/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->

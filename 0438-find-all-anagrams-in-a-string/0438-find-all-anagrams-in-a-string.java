@@ -4,17 +4,28 @@ class Solution {
         int n = s.length(), m = p.length();
         if(m > n) return res;
 
-        int[] freq = new int[26];
-        for(char c: p.toCharArray()) freq[c-'a']++;
+        int[] target = new int[26];
+        int[] window = new int[26];
+        
+        for (int i = 0; i < m; i++) {
+            target[p.charAt(i) - 'a']++;
+        }
 
-        for(int i=0; i<=n-m; i++){
-            int[] win = new int[26];
+        for (int i = 0; i < m; i++) {
+            window[s.charAt(i) - 'a']++;
+        }
 
-            for(int j=i; j<i+m; j++){
-                win[s.charAt(j)-'a']++;
+        if (Arrays.equals(target, window)) {
+            res.add(0);
+        }
+
+        for(int i=m; i<n; i++){
+            window[s.charAt(i-m)-'a']--;
+            window[s.charAt(i)-'a']++;
+
+            if (Arrays.equals(target, window)) {
+                res.add(i-m+1);   
             }
-
-            if(Arrays.equals(win, freq)) res.add(i);
         }
         return res;
     }

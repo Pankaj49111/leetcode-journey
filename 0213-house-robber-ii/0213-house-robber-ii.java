@@ -1,24 +1,32 @@
 class Solution {
+
     public int rob(int[] nums) {
         int n = nums.length;
-        if(n == 1) return nums[0];
 
-        int c1 = robAlt(nums, 0, n-2);
-        int c2 = robAlt(nums, 1, n-1);
+        if (n == 1) return nums[0];
 
-        return Math.max(c1, c2);
+        int[] dp1 = new int[n];
+        Arrays.fill(dp1, -1);
+
+        int case1 = solve(nums, 0, n - 2, dp1);
+
+        int[] dp2 = new int[n];
+        Arrays.fill(dp2, -1);
+
+        int case2 = solve(nums, 1, n - 1, dp2);
+
+        return Math.max(case1, case2);
     }
 
-    int robAlt(int[] nums, int l, int r){
-        int p1 = 0, p2 = 0;
-        for(int i=l; i<=r; i++){
-            int take = nums[i] + p2;
-            int skip = p1;
+    private int solve(int[] nums, int start, int i, int[] dp) {
+        if (i < start) return 0;
 
-            int curr = Math.max(take, skip);
-            p2 = p1;
-            p1 = curr;
-        }
-        return p1;
+        if (dp[i] != -1) return dp[i];
+
+        int rob = nums[i] + solve(nums, start, i - 2, dp);
+
+        int skip = solve(nums, start, i - 1, dp);
+
+        return dp[i] = Math.max(rob, skip);
     }
 }

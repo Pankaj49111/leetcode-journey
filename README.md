@@ -317,6 +317,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/Pankaj49111/leetcode-journey/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pankaj49111/leetcode-journey/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/Pankaj49111/leetcode-journey/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3453-separate-squares-i](https://github.com/Pankaj49111/leetcode-journey/tree/master/3453-separate-squares-i) |
 | [3454-separate-squares-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/3454-separate-squares-ii) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Pankaj49111/leetcode-journey/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
@@ -381,6 +382,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Pankaj49111/leetcode-journey/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Pankaj49111/leetcode-journey/tree/master/3074-apple-redistribution-into-boxes) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/Pankaj49111/leetcode-journey/tree/master/3075-maximize-happiness-of-selected-children) |
+| [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/Pankaj49111/leetcode-journey/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/Pankaj49111/leetcode-journey/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/Pankaj49111/leetcode-journey/tree/master/3474-lexicographically-smallest-generated-string) |
 | [3620-maximum-number-of-distinct-elements-after-operations](https://github.com/Pankaj49111/leetcode-journey/tree/master/3620-maximum-number-of-distinct-elements-after-operations) |
@@ -507,6 +509,7 @@ This repository contains my accepted LeetCode Java submissions.
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Pankaj49111/leetcode-journey/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Pankaj49111/leetcode-journey/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/Pankaj49111/leetcode-journey/tree/master/2134-maximize-the-confusion-of-an-exam) |
+| [3439-reschedule-meetings-for-maximum-free-time-i](https://github.com/Pankaj49111/leetcode-journey/tree/master/3439-reschedule-meetings-for-maximum-free-time-i) |
 | [3610-find-x-sum-of-all-k-long-subarrays-i](https://github.com/Pankaj49111/leetcode-journey/tree/master/3610-find-x-sum-of-all-k-long-subarrays-i) |
 | [3640-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/Pankaj49111/leetcode-journey/tree/master/3640-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/Pankaj49111/leetcode-journey/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
